@@ -163,7 +163,7 @@ the `*.web.app` names).
 
 | Firebase project | for | Firestore rules owned by |
 |---|---|---|
-| `bdotrad-for-the-ppl` | public facing: Apps, HowIThinkItWorks | `BdRapps` |
+| `bdotrad-for-the-ppl` | public facing: Apps, HowIThinkItWorks, Calc | `BdRapps` |
 | `bdotrad-for-me` | private (Brad's Google account only): Drop, Stuff, ImpSys (MakeGood), Gifts | `BdRNotes` |
 
 | what | handle | URL(s) | status |
@@ -173,6 +173,7 @@ the `*.web.app` names).
 | BdRStuff — linked, searchable pages over BdRNotes' `notes/` | `Stuff` | `https://stuff.bdotrad.me` (site `bdotrad-stuff` in `bdotrad-for-me`) | live |
 | BdRImpSys — MakeGood improvement tracker | `ImpSys` | `https://makegood.bdotrad.me` (site `bdotrad-makegood` in `bdotrad-for-me`; also `bdotrad-makegood.web.app`) | live on web.app; custom domain waiting on GoDaddy CNAME |
 | BdRGifts — gift ideas, bought gifts, who paid | `Gifts` | `https://gifts.bdotrad.me` (site `bdotrad-gifts` in `bdotrad-for-me`; also `bdotrad-gifts.web.app`) | live (2026-11-28) |
+| BdRCalc — library of calculators (tapered hole, …) | `Calc` | `https://calc.bdotrad.me` (site `bdotrad-calc` in `bdotrad-for-the-ppl`; also `bdotrad-calc.web.app`) | live on web.app (2026-11-29); custom domain waiting on Firebase console + GoDaddy CNAME |
 | Drop — BdRNotes' upload page (source `BdRNotes/web/drop`) | `Notes` | `https://drop.bdotrad.me` (site `bdotrad-drop` in `bdotrad-for-me`) | live (cert provisioning 2026-11-23) |
 
 The BdRNotes worker (ingest, summarise, Discord bot) runs on `RATSNEST`
@@ -218,6 +219,7 @@ write an Action block for Brad ([`Requests.md`](Requests.md)).
 | `BdRVSrvDev` | `DEV-cfg` | `DEV` | `DEV` | *(check repo)* | none |
 | `BdRImpSys` | `ImpSys` | `DEV` | `AMI` (worker `impsys.service`, pull) + Firebase Hosting site `bdotrad-makegood` in `bdotrad-for-me` (MakeGood) | `BdRImpSys` | SQLite on `AMI` (master copy) + Firestore `bdotrad-for-me` (rules in BdRNotes) |
 | `BdRGifts` | `Gifts` | `DEV` | Firebase Hosting site `bdotrad-gifts` in `bdotrad-for-me` | `BdRGifts` | Firestore `bdotrad-for-me` `gifts/` (rules in BdRNotes) |
+| `BdRCalc` | `Calc` | `DEV` | Firebase Hosting site `bdotrad-calc` in `bdotrad-for-the-ppl` (`./publish.sh` from `DEV`) — no fleet box | `BdRCalc` *(no remote yet)* | none (static) |
 
 ## Known drift to reconcile (2026-09-08)
 

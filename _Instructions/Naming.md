@@ -67,6 +67,7 @@ Canonical = the repo directory name. Handle is for tables and prose.
 | `DEV-cfg` | `BdRVSrvDev` | server-config repo for the DEV box (nginx / TLS / tailnet front door / CloudCLI) | `DEV` |
 | `ImpSys` | `BdRImpSys` | improvement-tracking system — worker `impsys.service` on `AMI` + online interface **MakeGood** `https://makegood.bdotrad.me` | `AMI` + Firebase `bdotrad-for-me` |
 | `Gifts` | `BdRGifts` | gift tracker (ideas, bought gifts, who paid) `https://gifts.bdotrad.me` | Firebase `bdotrad-for-me` |
+| `Calc` | `BdRCalc` | library of calculators (tapered hole, …) `https://calc.bdotrad.me` | Firebase `bdotrad-for-the-ppl` *(no fleet box)* |
 | `CloudCLI` | *(third-party, no repo)* | `@cloudcli-ai/cloudcli` — Claude Code web UI | `DEV` |
 
 Aliases to never use in new writing: `BdRIS` → `ImpSys`/`BdRImpSys`;
