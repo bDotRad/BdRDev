@@ -172,7 +172,7 @@ the `*.web.app` names).
 | BdRHowIThinkItWorks — topic site + suggest/inbox + AI Skool | `HIW` | `https://howithinkitworks.bdotrad.me` (site `bdotrad-howithinkitworks` in `bdotrad-for-the-ppl`) | live |
 | BdRStuff — linked, searchable pages over BdRNotes' `notes/` | `Stuff` | `https://stuff.bdotrad.me` (site `bdotrad-stuff` in `bdotrad-for-me`) | live |
 | BdRImpSys — MakeGood improvement tracker | `ImpSys` | `https://makegood.bdotrad.me` (site `bdotrad-makegood` in `bdotrad-for-me`; also `bdotrad-makegood.web.app`) | live on web.app; custom domain waiting on GoDaddy CNAME |
-| BdRGifts — gift ideas, bought gifts, who paid | `Gifts` | `https://gifts.bdotrad.me` (site `bdotrad-gifts` in `bdotrad-for-me`; also `bdotrad-gifts.web.app`) | live on web.app (2026-11-28); custom domain waiting on GoDaddy CNAME; Firestore rules requested from BdRNotes |
+| BdRGifts — gift ideas, bought gifts, who paid | `Gifts` | `https://gifts.bdotrad.me` (site `bdotrad-gifts` in `bdotrad-for-me`; also `bdotrad-gifts.web.app`) | live (2026-11-28) |
 | Drop — BdRNotes' upload page (source `BdRNotes/web/drop`) | `Notes` | `https://drop.bdotrad.me` (site `bdotrad-drop` in `bdotrad-for-me`) | live (cert provisioning 2026-11-23) |
 
 The BdRNotes worker (ingest, summarise, Discord bot) runs on `RATSNEST`
