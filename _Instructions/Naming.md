@@ -66,6 +66,7 @@ Canonical = the repo directory name. Handle is for tables and prose.
 | `RatsNest-cfg` | `BdRPiSrvRatsNest` | server-config repo for the RATSNEST box (nginx / TLS / tailscale / provisioning) + its `srvhome` landing page; was `BdRPiSrvDungeon` until 2026-10-11 | `RATSNEST` (pull-only) |
 | `DEV-cfg` | `BdRVSrvDev` | server-config repo for the DEV box (nginx / TLS / tailnet front door / CloudCLI) | `DEV` |
 | `ImpSys` | `BdRImpSys` | improvement-tracking system — worker `impsys.service` on `AMI` + online interface **MakeGood** `https://makegood.bdotrad.me` | `AMI` + Firebase `bdotrad-for-me` |
+| `Gifts` | `BdRGifts` | gift tracker (ideas, bought gifts, who paid) `https://gifts.bdotrad.me` | Firebase `bdotrad-for-me` |
 | `CloudCLI` | *(third-party, no repo)* | `@cloudcli-ai/cloudcli` — Claude Code web UI | `DEV` |
 
 Aliases to never use in new writing: `BdRIS` → `ImpSys`/`BdRImpSys`;

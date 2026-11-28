@@ -164,7 +164,7 @@ the `*.web.app` names).
 | Firebase project | for | Firestore rules owned by |
 |---|---|---|
 | `bdotrad-for-the-ppl` | public facing: Apps, HowIThinkItWorks | `BdRapps` |
-| `bdotrad-for-me` | private (Brad's Google account only): Drop, Stuff, ImpSys (MakeGood) | `BdRNotes` |
+| `bdotrad-for-me` | private (Brad's Google account only): Drop, Stuff, ImpSys (MakeGood), Gifts | `BdRNotes` |
 
 | what | handle | URL(s) | status |
 |---|---|---|---|
@@ -172,6 +172,7 @@ the `*.web.app` names).
 | BdRHowIThinkItWorks — topic site + suggest/inbox + AI Skool | `HIW` | `https://howithinkitworks.bdotrad.me` (site `bdotrad-howithinkitworks` in `bdotrad-for-the-ppl`) | live |
 | BdRStuff — linked, searchable pages over BdRNotes' `notes/` | `Stuff` | `https://stuff.bdotrad.me` (site `bdotrad-stuff` in `bdotrad-for-me`) | live |
 | BdRImpSys — MakeGood improvement tracker | `ImpSys` | `https://makegood.bdotrad.me` (site `bdotrad-makegood` in `bdotrad-for-me`; also `bdotrad-makegood.web.app`) | live on web.app; custom domain waiting on GoDaddy CNAME |
+| BdRGifts — gift ideas, bought gifts, who paid | `Gifts` | `https://gifts.bdotrad.me` (site `bdotrad-gifts` in `bdotrad-for-me`; also `bdotrad-gifts.web.app`) | live on web.app (2026-11-28); custom domain waiting on GoDaddy CNAME; Firestore rules requested from BdRNotes |
 | Drop — BdRNotes' upload page (source `BdRNotes/web/drop`) | `Notes` | `https://drop.bdotrad.me` (site `bdotrad-drop` in `bdotrad-for-me`) | live (cert provisioning 2026-11-23) |
 
 The BdRNotes worker (ingest, summarise, Discord bot) runs on `RATSNEST`
@@ -216,6 +217,7 @@ write an Action block for Brad ([`Requests.md`](Requests.md)).
 | `BdRPiSrvRatsNest` | `RatsNest-cfg` | `DEV` | `RATSNEST` (pull) | `BdRPiSrvRatsNest` *(was `BdRPiSrvDungeon` until 2026-10-11)* | none |
 | `BdRVSrvDev` | `DEV-cfg` | `DEV` | `DEV` | *(check repo)* | none |
 | `BdRImpSys` | `ImpSys` | `DEV` | `AMI` (worker `impsys.service`, pull) + Firebase Hosting site `bdotrad-makegood` in `bdotrad-for-me` (MakeGood) | `BdRImpSys` | SQLite on `AMI` (master copy) + Firestore `bdotrad-for-me` (rules in BdRNotes) |
+| `BdRGifts` | `Gifts` | `DEV` | Firebase Hosting site `bdotrad-gifts` in `bdotrad-for-me` | `BdRGifts` | Firestore `bdotrad-for-me` `gifts/` (rules in BdRNotes) |
 
 ## Known drift to reconcile (2026-09-08)
 
