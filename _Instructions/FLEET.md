@@ -53,7 +53,7 @@ GitHub from here; every other box only pulls.
 | `srvhome` — box status page | `srvhome` | `https://bdrpisrvami.local/` | deployed — served at `/`, **not an app** |
 | BdRAMAssist | `AMAssist` | `https://bdramassist.local` · `…ts.net:8444` | building |
 | PlanBdRad | `PlanBdR` | `https://planbdrad.local` · `…ts.net:8443` | building |
-| self-hosted Supabase (Studio + API) — app DB | — | `:8000` / `:8443` studio | live |
+| self-hosted Supabase (Studio + API) — app DB, two apps' schemas: PlanBdRad's + `impsys` (BdRImpSys, role `impsys_worker` via pooler `127.0.0.1:5432`, not exposed through PostgREST) | — | `:8000` / `:8443` studio | live |
 | BdRImpSys — worker `impsys.service` (master copy, Claude triage, daily review, backups) | `ImpSys` | front end `https://makegood.bdotrad.me` (Firebase, see below) | building — page live, worker install pending (Brad) |
 | `AMI-cfg` = `BdRPiSrvAMI` repo | `AMI-cfg` | — | box config + canonical `srvhome/` source |
 
@@ -218,7 +218,7 @@ write an Action block for Brad ([`Requests.md`](Requests.md)).
 | `BdRPiSrvAMI` | `AMI-cfg` | `DEV` | `AMI` (pull, as `~/projects/BdRPiAMI/`) | `BdRPiSrvAMI` | SQLite `srvhome.db` |
 | `BdRPiSrvRatsNest` | `RatsNest-cfg` | `DEV` | `RATSNEST` (pull) | `BdRPiSrvRatsNest` *(was `BdRPiSrvDungeon` until 2026-10-11)* | none |
 | `BdRVSrvDev` | `DEV-cfg` | `DEV` | `DEV` | *(check repo)* | none |
-| `BdRImpSys` | `ImpSys` | `DEV` | `AMI` (worker `impsys.service`, pull) + Firebase Hosting site `bdotrad-makegood` in `bdotrad-for-me` (MakeGood) | `BdRImpSys` | SQLite on `AMI` (master copy) + Firestore `bdotrad-for-me` (rules in BdRNotes) |
+| `BdRImpSys` | `ImpSys` | `DEV` | `AMI` (worker `impsys.service`, pull) + Firebase Hosting site `bdotrad-makegood` in `bdotrad-for-me` (MakeGood) | `BdRImpSys` | Supabase on `AMI` (schema `impsys`, master copy) + Firestore `bdotrad-for-me` `makegood/` (rules in BdRNotes) |
 | `BdRGifts` | `Gifts` | `DEV` | Firebase Hosting site `bdotrad-gifts` in `bdotrad-for-me` | `BdRGifts` | Firestore `bdotrad-for-me` `gifts/` (rules in BdRNotes) |
 | `BdRCalc` | `Calc` | `DEV` | Firebase Hosting site `bdotrad-calc` in `bdotrad-for-the-ppl` (`./publish.sh` from `DEV`) — no fleet box | `BdRCalc` *(no remote yet)* | none (static) |
 | `BdRMe` | `Me` | `DEV` | Firebase Hosting site `bdotrad-me` in `bdotrad-for-me` (`./publish.sh` from `DEV`) — no fleet box | `BdRMe` *(no remote yet)* | none (static) |
