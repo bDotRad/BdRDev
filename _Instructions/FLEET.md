@@ -171,7 +171,7 @@ the `*.web.app` names).
 | BdRapps — static web apps (BdRdraw, carry-panel-demo, …; BdRbowtie archived) | `Apps` | `https://apps.bdotrad.me` (site `bdotrad-apps` in `bdotrad-for-the-ppl`) | live |
 | BdRHowIThinkItWorks — topic site + suggest/inbox + AI Skool | `HIW` | `https://howithinkitworks.bdotrad.me` (site `bdotrad-howithinkitworks` in `bdotrad-for-the-ppl`) | live |
 | BdRStuff — linked, searchable pages over BdRNotes' `notes/` | `Stuff` | `https://stuff.bdotrad.me` (site `bdotrad-stuff` in `bdotrad-for-me`) | live |
-| BdRImpSys — MakeGood improvement tracker | `ImpSys` | `https://makegood.bdotrad.me` (site `bdotrad-makegood` in `bdotrad-for-me`; also `bdotrad-makegood.web.app`) | live on web.app; custom domain waiting on GoDaddy CNAME |
+| BdRImpSys — MakeGood improvement tracker | `ImpSys` | `https://makegood.bdotrad.me` (site `bdotrad-makegood` in `bdotrad-for-me`; also `bdotrad-makegood.web.app`) | live (custom domain confirmed 2026-11-30) |
 | BdRGifts — gift ideas, bought gifts, who paid | `Gifts` | `https://gifts.bdotrad.me` (site `bdotrad-gifts` in `bdotrad-for-me`; also `bdotrad-gifts.web.app`) | live (2026-11-28) |
 | BdRCalc — library of calculators (tapered hole, …) | `Calc` | `https://calc.bdotrad.me` (site `bdotrad-calc` in `bdotrad-for-the-ppl`; also `bdotrad-calc.web.app`) | live on web.app (2026-11-29); custom domain waiting on Firebase console + GoDaddy CNAME |
 | BdRMe — front page, one tile per hosted site (`.bdotrad.me` + `*.web.app` addresses) | `Me` | `https://me.bdotrad.me` (site `bdotrad-me` in `bdotrad-for-me`; also `bdotrad-me.web.app`) | live on web.app (2026-11-29); custom domain waiting on Firebase console + GoDaddy CNAME |
