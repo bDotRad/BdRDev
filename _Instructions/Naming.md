@@ -60,7 +60,7 @@ Canonical = the repo directory name. Handle is for tables and prose.
 | `WebGUI` | `BdRWebGUIDev` | one-page web-GUI sandbox, dev only | `DEV` |
 | `Apps` | `BdRapps` | static web apps shared with other people (BdRdraw, carry-panel-demo, …; BdRbowtie archived), `https://apps.bdotrad.me` | Firebase `bdotrad-for-the-ppl` *(no fleet box)* |
 | `HIW` | `BdRHowIThinkItWorks` | How I Think It Works — public topic site, suggest/inbox, AI Skool, `https://howithinkitworks.bdotrad.me` | Firebase `bdotrad-for-the-ppl` *(no fleet box)* |
-| `Stuff` | `BdRStuff` | linked, searchable front end to the Drop → BdRNotes library, `https://stuff.bdotrad.me` | Firebase `bdotrad-for-me` *(no fleet box)* |
+| `Stuff` | `BdRStuff` | linked, searchable front end to the Drop → BdRNotes library, `https://stuff.bdotrad.me`; its Wiki (topic articles) `https://wiki.bdotrad.me` | Firebase `bdotrad-for-me` *(no fleet box)* |
 | `Notes` | `BdRNotes` | Brad's private notes inbox + library: worker on `RATSNEST`, Drop upload page `https://drop.bdotrad.me` | `RATSNEST` + Firebase `bdotrad-for-me` |
 | `AMI-cfg` | `BdRPiSrvAMI` | server-config repo for the AMI box (nginx / TLS / provisioning) + **the canonical home of `srvhome`** (`srvhome/`) | `AMI` (pull-only) |
 | `RatsNest-cfg` | `BdRPiSrvRatsNest` | server-config repo for the RATSNEST box (nginx / TLS / tailscale / provisioning) + its `srvhome` landing page; was `BdRPiSrvDungeon` until 2026-10-11 | `RATSNEST` (pull-only) |

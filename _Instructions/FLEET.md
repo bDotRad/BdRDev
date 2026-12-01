@@ -164,13 +164,14 @@ the `*.web.app` names).
 | Firebase project | for | Firestore rules owned by |
 |---|---|---|
 | `bdotrad-for-the-ppl` | public facing: Apps, HowIThinkItWorks, Calc | `BdRapps` |
-| `bdotrad-for-me` | private (Brad's Google account only): Drop, Stuff, ImpSys (MakeGood), Gifts; also Me (static, no auth) | `BdRNotes` |
+| `bdotrad-for-me` | private (Brad's Google account only): Drop, Stuff (+ its Wiki), ImpSys (MakeGood), Gifts; also Me (static, no auth) | `BdRNotes` |
 
 | what | handle | URL(s) | status |
 |---|---|---|---|
 | BdRapps — static web apps (BdRdraw, carry-panel-demo, …; BdRbowtie archived) | `Apps` | `https://apps.bdotrad.me` (site `bdotrad-apps` in `bdotrad-for-the-ppl`) | live |
 | BdRHowIThinkItWorks — topic site + suggest/inbox + AI Skool | `HIW` | `https://howithinkitworks.bdotrad.me` (site `bdotrad-howithinkitworks` in `bdotrad-for-the-ppl`) | live |
 | BdRStuff — linked, searchable pages over BdRNotes' `notes/` | `Stuff` | `https://stuff.bdotrad.me` (site `bdotrad-stuff` in `bdotrad-for-me`) | live |
+| BdRStuff's Wiki — one clean article per topic, links into Stuff (same repo + `public/`, Hosting target `wiki`) | `Stuff` | `https://wiki.bdotrad.me` (site `bdotrad-wiki` in `bdotrad-for-me`; also `bdotrad-wiki.web.app`) | deployed 2026-12-02; custom domain + Auth authorized domain waiting on Brad |
 | BdRImpSys — MakeGood improvement tracker | `ImpSys` | `https://makegood.bdotrad.me` (site `bdotrad-makegood` in `bdotrad-for-me`; also `bdotrad-makegood.web.app`) | live (custom domain confirmed 2026-11-30) |
 | BdRGifts — gift ideas, bought gifts, who paid | `Gifts` | `https://gifts.bdotrad.me` (site `bdotrad-gifts` in `bdotrad-for-me`; also `bdotrad-gifts.web.app`) | live (2026-11-28) |
 | BdRCalc — library of calculators (tapered hole, …) | `Calc` | `https://calc.bdotrad.me` (site `bdotrad-calc` in `bdotrad-for-the-ppl`; also `bdotrad-calc.web.app`) | live (custom domain 2026-12-01) |
@@ -213,7 +214,7 @@ write an Action block for Brad ([`Requests.md`](Requests.md)).
 | `BdRWebGUIDev` | `WebGUI` | `DEV` | `DEV` | `BdRWebGUIDev` | none |
 | `BdRapps` | `Apps` | `DEV` | Firebase Hosting site `bdotrad-apps` in `bdotrad-for-the-ppl` (`./publish.sh` from `DEV`) — no fleet box | `BdRapps` (submodules `BdRdraw`, `BdotRBowTie` — archived) | Firestore `bdotrad-for-the-ppl` (owns its rules) |
 | `BdRHowIThinkItWorks` | `HIW` | `DEV` | Firebase Hosting site `bdotrad-howithinkitworks` in `bdotrad-for-the-ppl` (`./publish.sh` from `DEV`) — no fleet box | `BdRHowIThinkItWorks` | Firestore `bdotrad-for-the-ppl` (rules in BdRapps) |
-| `BdRStuff` | `Stuff` | `DEV` | Firebase Hosting site `bdotrad-stuff` in `bdotrad-for-me` (`./publish.sh` from `DEV`) — no fleet box | `BdRStuff` | reads Firestore `notes/` in `bdotrad-for-me` (rules in BdRNotes) |
+| `BdRStuff` | `Stuff` | `DEV` | Firebase Hosting sites `bdotrad-stuff` + `bdotrad-wiki` (the Wiki) in `bdotrad-for-me` (`./publish.sh` deploys both from `DEV`) — no fleet box | `BdRStuff` | reads Firestore `notes/` in `bdotrad-for-me` (rules in BdRNotes) |
 | `BdRNotes` | `Notes` | `DEV` | `RATSNEST` (worker `bdrnotes`, pull) + Firebase Hosting site `bdotrad-drop` in `bdotrad-for-me` (Drop page) | `BdRNotes` *(no remote yet)* | vault `.md` on `RATSNEST` (source of truth) + Firestore `bdotrad-for-me` (owns its rules) |
 | `BdRPiSrvAMI` | `AMI-cfg` | `DEV` | `AMI` (pull, as `~/projects/BdRPiAMI/`) | `BdRPiSrvAMI` | SQLite `srvhome.db` |
 | `BdRPiSrvRatsNest` | `RatsNest-cfg` | `DEV` | `RATSNEST` (pull) | `BdRPiSrvRatsNest` *(was `BdRPiSrvDungeon` until 2026-10-11)* | none |
