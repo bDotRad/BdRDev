@@ -43,6 +43,8 @@ GitHub from here; every other box only pulls.
 | BdRDev dashboard + scheduler | `DEV` | `https://bdrpisrvdev.local` · `https://bdrpisrvdev.tail0ed3f6.ts.net` | live — served at `/` |
 | CloudCLI (Claude Code web UI) | `CloudCLI` | `http://bdrpisrvdev:3001` (tailnet IP only) | deployed |
 | BdRWebGUIDev | `WebGUI` | `http://bdrpisrvdev.local:8430` · `…ts.net:8430` | live |
+| BdRInterlock — PLC trip/interlock workbook as a web app (client data, not public) | `Interlock` | `http://127.0.0.1:8460`; planned `https://bdrpisrvdev.tail0ed3f6.ts.net:8446` | built 2026-12-02; service + serve waiting on Brad (`BdRInterlock/_Requests/rServe it.md`) |
+| notes → DEV handoff (`app/notes_handoff.py`, timer `bdrdev-notes-handoff`) | — | — | built 2026-12-02; reads `RATSNEST:~/vault` over SSH (read-only), drops READY `_Requests/rNote …/` here; timer install waiting on Brad |
 | self-hosted Supabase — fleet **ecosystem** DB | — | `http://127.0.0.1:8000` | live (this box is ecosystem master) |
 | `DEV-cfg` = `BdRVSrvDev` repo | `DEV-cfg` | — | box config only, not a service |
 
@@ -179,7 +181,9 @@ the `*.web.app` names).
 | Drop — BdRNotes' upload page (source `BdRNotes/web/drop`) | `Notes` | `https://drop.bdotrad.me` (site `bdotrad-drop` in `bdotrad-for-me`) | live (cert provisioning 2026-11-23) |
 
 The BdRNotes worker (ingest, summarise, Discord bot) runs on `RATSNEST`
-as systemd `bdrnotes`, writing to `bdotrad-for-me`.
+as systemd `bdrnotes`, writing to `bdotrad-for-me`. A `request` note that is a
+software build is flagged `dev: "queued"` there and collected by `DEV`'s
+`app/notes_handoff.py` into BdRDev's `_Requests/` (2026-12-02).
 
 In Supabase these rows have `runs_on_server_id = NULL` (no box) and the
 public URL in `local_url`, since the schema has no column for an
@@ -223,6 +227,7 @@ write an Action block for Brad ([`Requests.md`](Requests.md)).
 | `BdRGifts` | `Gifts` | `DEV` | Firebase Hosting site `bdotrad-gifts` in `bdotrad-for-me` | `BdRGifts` | Firestore `bdotrad-for-me` `gifts/` (rules in BdRNotes) |
 | `BdRCalc` | `Calc` | `DEV` | Firebase Hosting site `bdotrad-calc` in `bdotrad-for-the-ppl` (`./publish.sh` from `DEV`) — no fleet box | `BdRCalc` *(no remote yet)* | none (static) |
 | `BdRMe` | `Me` | `DEV` | Firebase Hosting site `bdotrad-me` in `bdotrad-for-me` (`./publish.sh` from `DEV`) — no fleet box | `BdRMe` *(no remote yet)* | none (static) |
+| `BdRInterlock` | `Interlock` | `DEV` | `DEV` (port 8460; systemd `bdrinterlock` pending) | `BdRInterlock` (private) | SQLite `data/interlock.db` (gitignored, client data) |
 
 ## Known drift to reconcile (2026-09-08)
 

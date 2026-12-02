@@ -55,7 +55,15 @@ The Pi keys off the leading six digits. Files without them are ignored.
   any other request.
 - Record the routing decision in `Requests.md` under `## Completed`, so
   Brad can see who got the brief and why.
-- There's no automatic watcher yet. Pickup happens when a BdRDev session
+- **Briefs from the notes library (2026-12-02).** A `request` note dropped into
+  BdRNotes (Drop page, Discord, Drive drop folder) that asks for software is
+  flagged `dev: "queued"` on `RATSNEST`. `app/notes_handoff.py` (timer
+  `bdrdev-notes-handoff`, every 5 min) collects it over SSH into a READY
+  `_Requests/rNote <title>/` here, with the note and its attachments. Dispatch it
+  the same way as a RatDev brief. The folder is gitignored, because this repo is
+  public: archive a routing line only, never the note text or attachments. Record
+  of what's been collected: `state/notes_handoff.json`.
+- There's no automatic watcher yet for the Drive folder. Pickup happens when a BdRDev session
   is asked to check the folder, using the claude.ai Google Drive
   connector. The connector only exists in interactive sessions.
 - Dispatched so far: `261018 RatsNest Gear Inventory` → new project
