@@ -80,6 +80,8 @@ The Pi keys off the leading six digits. Files without them are ignored.
   AI Skool moved in as `/ai_skool/`; BdRapps hands the site over).
   `261203 BdRBuild` (v5) → new project `BdRBuild` (build.bdotrad.me,
   Firebase site `bdotrad-build` in `bdotrad-for-the-ppl`, GitHub private).
+  `261204 BdRModelViewer` → existing `BdRapps` (new page `/modelviewer/`,
+  static, Three.js vendored).
 
 ## Requests.md and Actions.md format
 
