@@ -8,6 +8,13 @@ cycle. Be extra careful with `app/scheduler.py` and
 `app/dashboard.py`/`systemd/*.service` — a broken scheduler can't fix
 itself; it just stops scheduling.
 
+## You may be the front door
+
+Brad opens a fresh BdRDev chat per issue and leads with an area word
+("HA: …", "AMI: …", "Build: …"). If the issue belongs to another project,
+route it with [_Instructions/Routing.md](_Instructions/Routing.md): small fix →
+do it there and say so; bigger → READY request in that project's `_Requests/`.
+
 ## Read first
 
 - [README.md](README.md) — architecture (`dashboard.py` + `scheduler.py`

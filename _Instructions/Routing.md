@@ -1,0 +1,55 @@
+# Routing — "which project handles this?"
+
+How Brad works (2026-12-04): **one new chat per issue, opened in BdRDev, led
+with an area word** ("HA: …", "AMI: …", "Build: …"). Close it when the issue
+is fixed. The session uses this table to find the project, its sandbox folder,
+where it runs and how changes get there, so Brad never has to pick a project
+himself.
+
+Facts here are a lookup only: `FLEET.md` / `Naming.md` win if they disagree.
+
+## How to act on a match
+
+1. Find the area word (or the obvious subject) in the table.
+2. Read that project's `CLAUDE.md` before touching anything.
+3. **Small and clear** (a bug, a one-file fix): do it in that project and
+   say which project you changed. Follow its deploy step.
+4. **Bigger, or another session may be in there:** write a READY
+   `_Requests/r<Title>.md` in that project (Brad's words verbatim + decisions
+   made). The scheduler wakes it. Make sure it's in
+   `state/selected_projects.json`.
+5. **No match:** ask Brad once which area it is, then add the row here.
+6. Remote boxes are read-only from DEV (guardrails): no restarts or sudo
+   there. Write an Action block for Brad instead.
+
+## Table
+
+| Brad says | Project (sandbox) | Runs on / served from | Changes get there by |
+|---|---|---|---|
+| **HA**, Home Assistant, RNA, voice, Assist, automations, Shelly, devices at home | `BdRNA` | `RNA` (HA Green, `10.10.10.100`) | HA API from DEV; no code deploy. Access notes: `BdRNA/References/HA-access.md` |
+| **Nest**, RatsNest, the RatsNest Pi | `BdRPiSrvRatsNest` (box config) | `RATSNEST` (`10.10.10.10`) | push from DEV, box pulls |
+| Dungeon, ESP32, circuits, bench testing | `BdRDungeon` | `RATSNEST` (planned) | push, box pulls |
+| Gear, inventory, datasheets | `BdRTech` | `RATSNEST` | push, box pulls |
+| Notes, Drop, notes library | `BdRNotes` | `RATSNEST` worker + Firebase `bdotrad-for-me` (`drop.bdotrad.me`) | push / `publish.sh` |
+| Stuff, Wiki | `BdRStuff` | Firebase `bdotrad-for-me` (`stuff.`, `wiki.bdotrad.me`) | `publish.sh` |
+| **AMI**, asset management, work Pi | `BdRPiSrvAMI` (box config, srvhome) | `AMI` (`10.10.11.11`) | push, Brad presses Update on srvhome |
+| PlanBdR, PM plans, maintenance plans | `PlanBdRad` | `AMI` | push, AMI pulls |
+| AMAssist, FMECA, asset data prep | `BdRAMAssist` | `AMI` | push, AMI pulls |
+| ImpSys, MakeGood, improvements (work) | `BdRImpSys` | `AMI` worker + Firebase `bdotrad-for-me` (`makegood.bdotrad.me`) | push / `publish.sh` |
+| Interlock, PLC trips | `BdRInterlock` | `DEV` :8460 | local |
+| **Build**, build tracker, parts, phases | `BdRBuild` | Firebase `bdotrad-for-the-ppl` (`build.bdotrad.me`) | `publish.sh` |
+| **Apps**, small public web tools, model viewer, labs | `BdRapps` | Firebase `bdotrad-for-the-ppl` (`apps.bdotrad.me`); owns that project's Firestore rules | `publish.sh` |
+| Calc, calculators | `BdRCalc` | Firebase `bdotrad-for-the-ppl` (`calc.bdotrad.me`) | `publish.sh` |
+| HIW, How I Think It Works, AI Skool | `BdRHowIThinkItWorks` | Firebase `bdotrad-for-the-ppl` | `publish.sh` |
+| Gifts | `BdRGifts` | Firebase `bdotrad-for-me` | `publish.sh` |
+| Me, front page, list of sites | `BdRMe` | Firebase `bdotrad-for-me` (`me.bdotrad.me`) | `publish.sh` |
+| Bird, bird detector | `BdRBirdDetector` | `BIRD` (off-tailnet) | push, box pulls |
+| **DEV**, dashboard, scheduler, fleet, domains, DNS, new project, RatDev brief | `BdRDev` | `DEV` | local; dashboard restart needs Brad |
+| WebGUI sandbox | `BdRWebGUIDev` | `DEV` :8430 | local |
+| HomeStore, NAS, photos, Immich | none yet (brief `261203 BdRHomeStore`, idea stage) | planned NAS | — |
+
+New public sites: Firebase `bdotrad-for-the-ppl` (Hosting + Firestore +
+Storage). Private data: Drive, later the NAS. See `FLEET.md`.
+
+Keep this table current: a new project or area adds a row in the same
+change that adds it to `FLEET.md`.
