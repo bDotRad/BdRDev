@@ -78,6 +78,8 @@ The Pi keys off the leading six digits. Files without them are ignored.
   `261121 HowIThinkStuffWorks` → new project `BdRHowIThinkItWorks`
   (howithinkitworks.bdotrad.me, Brad kept that name; main page + topics,
   AI Skool moved in as `/ai_skool/`; BdRapps hands the site over).
+  `261203 BdRBuild` (v5) → new project `BdRBuild` (build.bdotrad.me,
+  Firebase site `bdotrad-build` in `bdotrad-for-the-ppl`, GitHub private).
 
 ## Requests.md and Actions.md format
 

@@ -68,6 +68,7 @@ Canonical = the repo directory name. Handle is for tables and prose.
 | `ImpSys` | `BdRImpSys` | improvement-tracking system — worker `impsys.service` on `AMI` + online interface **MakeGood** `https://makegood.bdotrad.me` | `AMI` + Firebase `bdotrad-for-me` |
 | `Gifts` | `BdRGifts` | gift tracker (ideas, bought gifts, who paid) `https://gifts.bdotrad.me` | Firebase `bdotrad-for-me` |
 | `Calc` | `BdRCalc` | library of calculators (tapered hole, …) `https://calc.bdotrad.me` | Firebase `bdotrad-for-the-ppl` *(no fleet box)* |
+| `Build` | `BdRBuild` | maker build tracker `https://build.bdotrad.me` | Firebase `bdotrad-for-the-ppl` *(no fleet box)* |
 | `Me` | `BdRMe` | front page of every hosted site `https://me.bdotrad.me` | Firebase `bdotrad-for-me` *(no fleet box)* |
 | `Interlock` | `BdRInterlock` | PLC trip/interlock workbook as a web app (devices, report, what-if, Ask); client data, not public | `DEV` |
 | `CloudCLI` | *(third-party, no repo)* | `@cloudcli-ai/cloudcli` — Claude Code web UI | `DEV` |

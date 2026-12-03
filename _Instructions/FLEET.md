@@ -165,7 +165,7 @@ the `*.web.app` names).
 
 | Firebase project | for | Firestore rules owned by |
 |---|---|---|
-| `bdotrad-for-the-ppl` | public facing: Apps, HowIThinkItWorks, Calc | `BdRapps` |
+| `bdotrad-for-the-ppl` | public facing: Apps, HowIThinkItWorks, Calc, Build | `BdRapps` |
 | `bdotrad-for-me` | private (Brad's Google account only): Drop, Stuff (+ its Wiki), ImpSys (MakeGood), Gifts; also Me (static, no auth) | `BdRNotes` |
 
 | what | handle | URL(s) | status |
@@ -177,6 +177,7 @@ the `*.web.app` names).
 | BdRImpSys — MakeGood improvement tracker | `ImpSys` | `https://makegood.bdotrad.me` (site `bdotrad-makegood` in `bdotrad-for-me`; also `bdotrad-makegood.web.app`) | live (custom domain confirmed 2026-11-30) |
 | BdRGifts — gift ideas, bought gifts, who paid | `Gifts` | `https://gifts.bdotrad.me` (site `bdotrad-gifts` in `bdotrad-for-me`; also `bdotrad-gifts.web.app`) | live (2026-11-28) |
 | BdRCalc — library of calculators (tapered hole, …) | `Calc` | `https://calc.bdotrad.me` (site `bdotrad-calc` in `bdotrad-for-the-ppl`; also `bdotrad-calc.web.app`) | live (custom domain 2026-12-01) |
+| BdRBuild — maker build tracker (phases, parts, vendor prices, carts, budget, timeline) | `Build` | `https://build.bdotrad.me` (site `bdotrad-build` in `bdotrad-for-the-ppl`; also `bdotrad-build.web.app`) | placeholder live 2026-12-03; app being built; custom domain waiting on Brad |
 | BdRMe — front page, one tile per hosted site (`.bdotrad.me` + `*.web.app` addresses) | `Me` | `https://me.bdotrad.me` (site `bdotrad-me` in `bdotrad-for-me`; also `bdotrad-me.web.app`) | live (custom domain 2026-12-01) |
 | Drop — BdRNotes' upload page (source `BdRNotes/web/drop`) | `Notes` | `https://drop.bdotrad.me` (site `bdotrad-drop` in `bdotrad-for-me`) | live (cert provisioning 2026-11-23) |
 
@@ -226,6 +227,7 @@ write an Action block for Brad ([`Requests.md`](Requests.md)).
 | `BdRImpSys` | `ImpSys` | `DEV` | `AMI` (worker `impsys.service`, pull) + Firebase Hosting site `bdotrad-makegood` in `bdotrad-for-me` (MakeGood) | `BdRImpSys` | Supabase on `AMI` (schema `impsys`, master copy) + Firestore `bdotrad-for-me` `makegood/` (rules in BdRNotes) |
 | `BdRGifts` | `Gifts` | `DEV` | Firebase Hosting site `bdotrad-gifts` in `bdotrad-for-me` | `BdRGifts` | Firestore `bdotrad-for-me` `gifts/` (rules in BdRNotes) |
 | `BdRCalc` | `Calc` | `DEV` | Firebase Hosting site `bdotrad-calc` in `bdotrad-for-the-ppl` (`./publish.sh` from `DEV`) — no fleet box | `BdRCalc` *(no remote yet)* | none (static) |
+| `BdRBuild` | `Build` | `DEV` | Firebase Hosting site `bdotrad-build` in `bdotrad-for-the-ppl` (`./publish.sh` from `DEV`) — no fleet box | `BdRBuild` | Firestore `bdotrad-for-the-ppl` (rules in BdRapps) |
 | `BdRMe` | `Me` | `DEV` | Firebase Hosting site `bdotrad-me` in `bdotrad-for-me` (`./publish.sh` from `DEV`) — no fleet box | `BdRMe` *(no remote yet)* | none (static) |
 | `BdRInterlock` | `Interlock` | `DEV` | `DEV` (port 8460; systemd `bdrinterlock` pending) | `BdRInterlock` (private) | SQLite `data/interlock.db` (gitignored, client data) |
 
