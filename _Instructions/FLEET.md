@@ -163,6 +163,19 @@ frozen archive: old sites + BdRbowtie's `risks/` data, nothing deleted)
 into two Firebase projects. DNS for `bdotrad.me` is at GoDaddy (CNAMEs to
 the `*.web.app` names).
 
+**Hosting standard (Brad, 2026-12-03).** Every public site lives entirely
+on Firebase in `bdotrad-for-the-ppl`: Hosting for the pages, Firestore for
+data, Firebase Storage for files (photos, uploads). No fleet box and no
+Google Drive behind a public site. New public apps are built this way from
+the start; existing ones move to it when next touched (e.g. BdRBuild photos,
+now data URLs inside Firestore docs, go to Storage).
+Private data stays on Google Drive for now, and is expected to move to the
+NAS (`BdRHomeStore` brief) once it is installed.
+*Gap as of 2026-12-03:* `bdotrad-for-the-ppl` is on the free Spark plan
+(no billing) and Storage is not enabled. Storage buckets and Cloud Functions
+both need the Blaze plan, so Brad must upgrade the project before any
+public site can use file storage or server-side code.
+
 | Firebase project | for | Firestore rules owned by |
 |---|---|---|
 | `bdotrad-for-the-ppl` | public facing: Apps, HowIThinkItWorks, Calc, Build | `BdRapps` |
