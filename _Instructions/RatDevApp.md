@@ -81,7 +81,9 @@ The Pi keys off the leading six digits. Files without them are ignored.
   `261203 BdRBuild` (v5) → new project `BdRBuild` (build.bdotrad.me,
   Firebase site `bdotrad-build` in `bdotrad-for-the-ppl`, GitHub private).
   `261204 BdRModelViewer` → existing `BdRapps` (new page `/modelviewer/`,
-  static, Three.js vendored).
+  static, Three.js vendored); `261204 HowIThinkStuffWorks Topic - Basic
+  Electrical Circuits` → existing `BdRHowIThinkItWorks` (new topic page,
+  water-circuit sim).
 
 ## Requests.md and Actions.md format
 
