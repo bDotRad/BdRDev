@@ -173,6 +173,28 @@ favicon**, not just the in-page header image above:
 a one-line addition to `<head>`; no separate asset or route is needed
 since the logo file already ships for the header.
 
+### Private-site tag (`ForMyEyesOnly`)
+
+Every **private** site (anything hosted in Firebase `bdotrad-for-me`:
+Stuff, Wiki, MakeGood, Gifts, Drop, Me — added 2026-12-05) shows a small
+`ForMyEyesOnly` tag over the bottom edge of the header logo. Public sites
+(`bdotrad-for-the-ppl`) and fleet LAN apps don't get it.
+
+```html
+<a class="sh-logo-wrap" href="/"><img class="sh-logo" src="/rat-logo.png" alt="Home"><span class="sh-fmeo">ForMyEyesOnly</span></a>
+```
+
+```css
+.sh-logo-wrap { position: relative; display: block; flex-shrink: 0; line-height: 0; text-decoration: none; }
+.sh-fmeo {
+  position: absolute; left: 50%; bottom: -5px; transform: translateX(-50%);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 8px; font-weight: 700; line-height: 1; letter-spacing: 0.02em; white-space: nowrap;
+  color: #e7e9ee; background: #0f1115; border: 1px solid #3a4250; border-radius: 4px;
+  padding: 2px 4px; pointer-events: none;
+}
+```
+
 ## App-status tile
 
 The per-app status tile `srvhome` renders on its **App status** tab
