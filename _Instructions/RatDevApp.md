@@ -83,7 +83,9 @@ The Pi keys off the leading six digits. Files without them are ignored.
   `261204 BdRModelViewer` → existing `BdRapps` (new page `/modelviewer/`,
   static, Three.js vendored); `261204 HowIThinkStuffWorks Topic - Basic
   Electrical Circuits` → existing `BdRHowIThinkItWorks` (new topic page,
-  water-circuit sim).
+  water-circuit sim); `261207 BdRTankLab` (v2) → existing `BdRBuild`
+  (new build "N2O Tank Level and Depletion" with Methods / Layout / Tank
+  model / Data / Brainstorm tabs; no separate repo).
 
 ## Requests.md and Actions.md format
 
