@@ -86,6 +86,8 @@ The Pi keys off the leading six digits. Files without them are ignored.
   water-circuit sim); `261207 BdRTankLab` (v2) → existing `BdRBuild`
   (new build "N2O Tank Level and Depletion" with Methods / Layout / Tank
   model / Data / Brainstorm tabs; no separate repo).
+  `261209 BdRFlowLab` → existing `BdRapps` (new page `/flowlab/`, an app
+  first per Brad, kept embeddable so a BdRBuild build can use it later).
 
 ## Requests.md and Actions.md format
 
