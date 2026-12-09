@@ -192,7 +192,7 @@ public site can use file storage or server-side code.
 | BdRCalc — library of calculators (tapered hole, …) | `Calc` | `https://calc.bdotrad.me` (site `bdotrad-calc` in `bdotrad-for-the-ppl`; also `bdotrad-calc.web.app`) | live (custom domain 2026-12-01) |
 | BdRBuild — maker build tracker (phases, parts, vendor prices, carts, budget, timeline) | `Build` | `https://build.bdotrad.me` (site `bdotrad-build` in `bdotrad-for-the-ppl`; also `bdotrad-build.web.app`) | live (custom domain 2026-12-03); app built to brief step 7, waiting on BdRapps Firestore rules |
 | BdRMe — front page, one tile per hosted site (`.bdotrad.me` + `*.web.app` addresses) | `Me` | `https://me.bdotrad.me` (site `bdotrad-me` in `bdotrad-for-me`; also `bdotrad-me.web.app`) | live (custom domain 2026-12-01) |
-| BdRPass — slow KDF page (Argon2id / scrypt / PBKDF2, all in-browser) | `Pass` | `https://pass.bdotrad.me` (site `bdotrad-pass` in `bdotrad-for-me`; also `bdotrad-pass.web.app`) | live (2026-12-09; GoDaddy CNAME + ACME TXT added via API, cert issuing) |
+| BdRPass — slow KDF page (Argon2id / scrypt / PBKDF2, all in-browser) | `Pass` | `https://pass.bdotrad.me` (site `bdotrad-pass` in `bdotrad-for-me`; also `bdotrad-pass.web.app`) | live (custom domain 2026-12-09) |
 | Drop — BdRNotes' upload page (source `BdRNotes/web/drop`) | `Notes` | `https://drop.bdotrad.me` (site `bdotrad-drop` in `bdotrad-for-me`) | live (cert provisioning 2026-11-23) |
 
 The BdRNotes worker (ingest, summarise, Discord bot) runs on `RATSNEST`
