@@ -43,6 +43,7 @@ Facts here are a lookup only: `FLEET.md` / `Naming.md` win if they disagree.
 | HIW, How I Think It Works, AI Skool | `BdRHowIThinkItWorks` | Firebase `bdotrad-for-the-ppl` | `publish.sh` |
 | Gifts | `BdRGifts` | Firebase `bdotrad-for-me` | `publish.sh` |
 | Me, front page, list of sites | `BdRMe` | Firebase `bdotrad-for-me` (`me.bdotrad.me`) | `publish.sh` |
+| Pass, KDF, key derivation, password stretching | `BdRPass` | Firebase `bdotrad-for-me` (`pass.bdotrad.me`) | `publish.sh` |
 | Bird, bird detector | `BdRBirdDetector` | `BIRD` (off-tailnet) | push, box pulls |
 | **DEV**, dashboard, scheduler, fleet, domains, DNS, new project, RatDev brief | `BdRDev` | `DEV` | local; dashboard restart needs Brad |
 | WebGUI sandbox | `BdRWebGUIDev` | `DEV` :8430 | local |

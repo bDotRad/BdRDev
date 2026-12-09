@@ -70,6 +70,7 @@ Canonical = the repo directory name. Handle is for tables and prose.
 | `Calc` | `BdRCalc` | library of calculators (tapered hole, …) `https://calc.bdotrad.me` | Firebase `bdotrad-for-the-ppl` *(no fleet box)* |
 | `Build` | `BdRBuild` | maker build tracker `https://build.bdotrad.me` | Firebase `bdotrad-for-the-ppl` *(no fleet box)* |
 | `Me` | `BdRMe` | front page of every hosted site `https://me.bdotrad.me` | Firebase `bdotrad-for-me` *(no fleet box)* |
+| `Pass` | `BdRPass` | slow KDF page (secret + input → key) `https://pass.bdotrad.me` | Firebase `bdotrad-for-me` *(no fleet box)* |
 | `Interlock` | `BdRInterlock` | PLC trip/interlock workbook as a web app (devices, report, what-if, Ask); client data, not public | `DEV` |
 | `CloudCLI` | *(third-party, no repo)* | `@cloudcli-ai/cloudcli` — Claude Code web UI | `DEV` |
 
