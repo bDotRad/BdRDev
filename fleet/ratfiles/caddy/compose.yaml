@@ -1,0 +1,13 @@
+services:
+  caddy:
+    build: .
+    image: ratfiles-caddy
+    container_name: caddy
+    restart: always
+    network_mode: host
+    env_file: .env
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./data:/data
+      - ./config:/config
+      - /var/run/tailscale/tailscaled.sock:/var/run/tailscale/tailscaled.sock

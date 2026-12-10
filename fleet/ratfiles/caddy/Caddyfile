@@ -1,0 +1,16 @@
+# RatFiles front door: one Caddy for every name that points at this box.
+# bdotrad.me names: certs via GoDaddy DNS-01 (box is tailnet-only, no HTTP-01).
+# *.ts.net name: cert from tailscaled (socket mounted in compose).
+{
+	acme_dns godaddy {env.GODADDY_TOKEN}
+}
+
+# Immich (was `tailscale serve --https=443`)
+ratfiles.tail0ed3f6.ts.net, pics.bdotrad.me {
+	reverse_proxy 127.0.0.1:2283
+}
+
+# RNA's Home Assistant (HA must list this box in http trusted_proxies)
+home.bdotrad.me {
+	reverse_proxy 10.10.10.100:8123
+}
