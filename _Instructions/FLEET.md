@@ -242,7 +242,7 @@ write an Action block for Brad ([`Requests.md`](Requests.md)).
 | `BdRGifts` | `Gifts` | `DEV` | Firebase Hosting site `bdotrad-gifts` in `bdotrad-for-me` | `BdRGifts` | Firestore `bdotrad-for-me` `gifts/` (rules in BdRNotes) |
 | `BdRCalc` | `Calc` | `DEV` | Firebase Hosting site `bdotrad-calc` in `bdotrad-for-the-ppl` (`./publish.sh` from `DEV`) — no fleet box | `BdRCalc` *(no remote yet)* | none (static) |
 | `BdRBuild` | `Build` | `DEV` | Firebase Hosting site `bdotrad-build` in `bdotrad-for-the-ppl` (`./publish.sh` from `DEV`) — no fleet box | `BdRBuild` | Firestore `bdotrad-for-the-ppl` (rules in BdRapps) |
-| `BdRMe` | `Me` | `DEV` | Firebase Hosting site `bdotrad-me` in `bdotrad-for-me` (`./publish.sh` from `DEV`) — no fleet box | `BdRMe` *(no remote yet)* | none (static) |
+| `BdRMe` | `Me` | `DEV` | Firebase Hosting site `bdotrad-me` in `bdotrad-for-me` (`./publish.sh` from `DEV`) — no fleet box | `BdRMe` | none (static) |
 | `BdRPass` | `Pass` | `DEV` | Firebase Hosting site `bdotrad-pass` in `bdotrad-for-me` (`./publish.sh` from `DEV`) — no fleet box | `BdRPass` *(no remote yet)* | none (static) |
 | `BdRInterlock` | `Interlock` | `DEV` | `DEV` (port 8460; systemd `bdrinterlock` pending) | `BdRInterlock` (private) | SQLite `data/interlock.db` (gitignored, client data) |
 
