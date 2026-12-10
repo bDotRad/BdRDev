@@ -134,7 +134,7 @@ Pull-only from GitHub, pushes to Firebase. No Claude Code on the box.
 
 | what | handle | URL(s) | status |
 |---|---|---|---|
-| Home Assistant — configured by project `BdRNA` | `RNA` | `http://10.10.10.100:8123`, `http://rna.local:8123`, `http://rna:8123` (LAN via UDR7 DNS, and tailnet via MagicDNS), `http://rna.tail0ed3f6.ts.net:8123`, `https://rna.tail0ed3f6.ts.net:8443` (Tailscale Serve) | live |
+| Home Assistant — configured by project `BdRNA` | `RNA` | `http://10.10.10.100:8123`, `http://rna.local:8123`, `http://rna:8123` (LAN via UDR7 DNS, and tailnet via MagicDNS), `http://rna.tail0ed3f6.ts.net:8123`, `https://rna.tail0ed3f6.ts.net:8443` (Tailscale Serve), `https://home.bdotrad.me` (Firebase redirect to the 8443 URL) | live |
 | Kitchen TV kiosk dashboard — project `BdRNA` | `RNA` | `http://10.10.10.100:8123/kitchen-tv/calendar` (shown on the kitchen TV, Fully Kiosk at `10.10.10.123`) | live |
 
 A Home Assistant Green appliance running Home Assistant OS — not a Pi
@@ -193,6 +193,7 @@ public site can use file storage or server-side code.
 | BdRBuild — maker build tracker (phases, parts, vendor prices, carts, budget, timeline) | `Build` | `https://build.bdotrad.me` (site `bdotrad-build` in `bdotrad-for-the-ppl`; also `bdotrad-build.web.app`) | live (custom domain 2026-12-03); app built to brief step 7, waiting on BdRapps Firestore rules |
 | BdRMe — front page, one tile per hosted site (`.bdotrad.me` + `*.web.app` addresses) | `Me` | `https://me.bdotrad.me` (site `bdotrad-me` in `bdotrad-for-me`; also `bdotrad-me.web.app`) | live (custom domain 2026-12-01) |
 | BdRPass — slow KDF page (Argon2id / scrypt / PBKDF2, all in-browser) | `Pass` | `https://pass.bdotrad.me` (site `bdotrad-pass` in `bdotrad-for-me`; also `bdotrad-pass.web.app`) | live (custom domain 2026-12-09) |
+| BdRNA's `home` shortcut — redirect to RNA's Home Assistant (`https://rna.tail0ed3f6.ts.net:8443/`, so tailnet only); source `BdRNA/web/home` | `RNA` | `https://home.bdotrad.me` (site `bdotrad-home` in `bdotrad-for-me`; also `bdotrad-home.web.app`) | live 2026-12-10 (custom-domain cert pending at write time) |
 | Drop — BdRNotes' upload page (source `BdRNotes/web/drop`) | `Notes` | `https://drop.bdotrad.me` (site `bdotrad-drop` in `bdotrad-for-me`) | live (cert provisioning 2026-11-23) |
 
 The BdRNotes worker (ingest, summarise, Discord bot) runs on `RATSNEST`
