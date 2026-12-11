@@ -88,6 +88,8 @@ The Pi keys off the leading six digits. Files without them are ignored.
   model / Data / Brainstorm tabs; no separate repo).
   `261209 BdRFlowLab` → existing `BdRapps` (new page `/flowlab/`, an app
   first per Brad, kept embeddable so a BdRBuild build can use it later).
+  `261211 BdRCircuits` (v3) → new project `BdRCircuits` (RATSNEST,
+  tailnet only, circuits.bdotrad.me, not Firebase per Brad; GitHub private).
 
 ## Requests.md and Actions.md format
 
