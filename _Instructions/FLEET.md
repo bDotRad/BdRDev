@@ -163,6 +163,19 @@ frozen archive: old sites + BdRbowtie's `risks/` data, nothing deleted)
 into two Firebase projects. DNS for `bdotrad.me` is at GoDaddy (CNAMEs to
 the `*.web.app` names).
 
+**GoDaddy DNS access (Brad, 2026-12-11): sessions on `DEV` manage
+`bdotrad.me` records themselves** through the GoDaddy API. Don't hand Brad a
+"add this DNS record" Action. Credentials are in `~/.config/godaddy.env` on
+DEV (mode 600, `GODADDY_TOKEN`, sent as `Authorization: sso-key
+$GODADDY_TOKEN`, `https://api.godaddy.com/v1/domains/bdotrad.me/records`).
+Never echo, log or commit it. Read the existing records first, change only the
+one name you need (PUT `/records/{type}/{name}`, never a bulk PUT of the whole
+zone), and record what you changed in the request. Private names = an A record
+to a tailnet `100.x` address. As of 2026-12-11 a read-only test returned
+**401**: the stored value looks like a key without its `:secret` half. If it
+still fails, ask Brad for a working `KEY:SECRET` before falling back to an
+Action.
+
 **Hosting standard (Brad, 2026-12-03).** Every public site lives entirely
 on Firebase in `bdotrad-for-the-ppl`: Hosting for the pages, Firestore for
 data, Firebase Storage for files (photos, uploads). No fleet box and no
