@@ -28,3 +28,11 @@ home.bdotrad.me {
 	import godaddy_tls
 	reverse_proxy 10.10.10.100:8123
 }
+
+# BdRCircuits on RATSNEST, via its own tailscale serve front door (real ts.net cert)
+circuits.bdotrad.me {
+	import godaddy_tls
+	reverse_proxy https://bdrpisrvratsnest.tail0ed3f6.ts.net:8442 {
+		header_up Host {upstream_hostport}
+	}
+}

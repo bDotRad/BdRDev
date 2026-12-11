@@ -73,6 +73,7 @@ Canonical = the repo directory name. Handle is for tables and prose.
 | `Pass` | `BdRPass` | slow KDF page (secret + input → key) `https://pass.bdotrad.me` | Firebase `bdotrad-for-me` *(no fleet box)* |
 | `RoomDemo` | `BdRRoomDemo` | a mate's control room demolition tracker `https://roomdemo.bdotrad.me` | Firebase `bdotrad-for-the-ppl` *(no fleet box)* |
 | `Interlock` | `BdRInterlock` | PLC trip/interlock workbook as a web app (devices, report, what-if, Ask); client data, not public | `DEV` |
+| `Circuits` | `BdRCircuits` | schematic + 3D circuit planner, parts from JSON / Claude, wire list + BOM `https://circuits.bdotrad.me` (tailnet only) | `RATSNEST` |
 | `CloudCLI` | *(third-party, no repo)* | `@cloudcli-ai/cloudcli` — Claude Code web UI | `DEV` |
 
 Aliases to never use in new writing: `BdRIS` → `ImpSys`/`BdRImpSys`;

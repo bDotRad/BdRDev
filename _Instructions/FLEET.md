@@ -92,6 +92,7 @@ longer booted from), 4 GB RAM.
 |---|---|---|---|
 | `srvhome` — box landing page | `srvhome` | `https://bdrpisrvratsnest.tail0ed3f6.ts.net/` (`tailscale serve` → `127.0.0.1:8610`), `https://bdrpisrvratsnest.local/` (nginx) | live; runs from `~/projects/BdRPiSrvRatsNest/srvhome/`; intro + links to the box's apps above the status tabs |
 | BdRatsNest | `BdRatsNest` | `https://bdrpisrvratsnest.tail0ed3f6.ts.net:8441` (`tailscale serve` → `127.0.0.1:8440`), `https://bdratsnest.local/` (nginx) | live, systemd `bdratsnest.service` — **being decommissioned** (2026-11-14, replaced by `RNA`) |
+| BdRCircuits — schematic + 3D circuit planner (private, tailnet only) | `Circuits` | `https://circuits.bdotrad.me` (A record → RatFiles `100.121.68.62`, Caddy → RATSNEST `:8442`), `https://bdrpisrvratsnest.tail0ed3f6.ts.net:8442` (`tailscale serve` → `127.0.0.1:8470`) | built 2026-12-11; systemd `bdrcircuits` + serve + RatFiles Caddy block waiting on Brad (`BdRCircuits/_Requests/rBdRCircuits.md`) |
 
 **2026-10-11 (verified on-box):** both tailnet front doors return 200 —
 the 2026-09-27 `tailscale serve` breakage is fixed, and the stray
@@ -166,15 +167,16 @@ the `*.web.app` names).
 **GoDaddy DNS access (Brad, 2026-12-11): sessions on `DEV` manage
 `bdotrad.me` records themselves** through the GoDaddy API. Don't hand Brad a
 "add this DNS record" Action. Credentials are in `~/.config/godaddy.env` on
-DEV (mode 600, `GODADDY_TOKEN`, sent as `Authorization: sso-key
+DEV (mode 600, `GODADDY_TOKEN`, sent as `Authorization: Bearer
 $GODADDY_TOKEN`, `https://api.godaddy.com/v1/domains/bdotrad.me/records`).
 Never echo, log or commit it. Read the existing records first, change only the
 one name you need (PUT `/records/{type}/{name}`, never a bulk PUT of the whole
 zone), and record what you changed in the request. Private names = an A record
-to a tailnet `100.x` address. As of 2026-12-11 a read-only test returned
-**401**: the stored value looks like a key without its `:secret` half. If it
-still fails, ask Brad for a working `KEY:SECRET` before falling back to an
-Action.
+to a tailnet `100.x` address. *2026-12-11 (BdRCircuits):* the token is a
+PAT: `sso-key` returns **401**, `Bearer` works (same as the RatFiles Caddy
+patch). Used to add `circuits` → `100.121.68.62`. A name needing HTTPS on a
+custom domain points at **RatFiles** (its Caddy holds the DNS-01 certs), not
+at the app's own box: `tailscale serve` only has the `*.ts.net` cert.
 
 **Hosting standard (Brad, 2026-12-03).** Every public site lives entirely
 on Firebase in `bdotrad-for-the-ppl`: Hosting for the pages, Firestore for
@@ -260,6 +262,7 @@ write an Action block for Brad ([`Requests.md`](Requests.md)).
 | `BdRMe` | `Me` | `DEV` | Firebase Hosting site `bdotrad-me` in `bdotrad-for-me` (`./publish.sh` from `DEV`) — no fleet box | `BdRMe` | none (static) |
 | `BdRPass` | `Pass` | `DEV` | Firebase Hosting site `bdotrad-pass` in `bdotrad-for-me` (`./publish.sh` from `DEV`) — no fleet box | `BdRPass` *(no remote yet)* | none (static) |
 | `BdRInterlock` | `Interlock` | `DEV` | `DEV` (port 8460; systemd `bdrinterlock` pending) | `BdRInterlock` (private) | SQLite `data/interlock.db` (gitignored, client data) |
+| `BdRCircuits` | `Circuits` | `DEV` | `RATSNEST` (pull; systemd `bdrcircuits`, port 8470) | `BdRCircuits` (private) | JSON files `/home/bdr/data/bdrcircuits` (no DB) |
 
 ## Known drift to reconcile (2026-09-08)
 
