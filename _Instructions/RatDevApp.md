@@ -93,6 +93,11 @@ The Pi keys off the leading six digits. Files without them are ignored.
   tailnet only, circuits.bdotrad.me, not Firebase per Brad; GitHub private).
   `261212 SB1 Belt Feeder Replay` (notes library) → existing `BdRapps`
   (new static CSV-replay page; data stays out of `public/`, deploy only after Brad OKs).
+  `261212 BdRKitchenHub v3 correction` (notes library) → done in Drive by BdRDev
+  (brief v4 + marker; no build yet, decisions open; build target BdRNA).
+  `261212 Private home network diagram` (notes library) → new project `BdRNetMap`
+  (tailnet only, static, never public). `261212 Claude edit access under 001 Drop`
+  (notes library) → existing `BdRNotes` (append-drops in the drop pipeline).
 
 ## Requests.md and Actions.md format
 
