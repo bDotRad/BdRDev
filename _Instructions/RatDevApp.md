@@ -90,6 +90,8 @@ The Pi keys off the leading six digits. Files without them are ignored.
   first per Brad, kept embeddable so a BdRBuild build can use it later).
   `261211 BdRCircuits` (v3) → new project `BdRCircuits` (RATSNEST,
   tailnet only, circuits.bdotrad.me, not Firebase per Brad; GitHub private).
+  `261212 SB1 Belt Feeder Replay` (notes library) → existing `BdRapps`
+  (new static CSV-replay page; data stays out of `public/`, deploy only after Brad OKs).
 
 ## Requests.md and Actions.md format
 
