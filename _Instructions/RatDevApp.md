@@ -57,8 +57,9 @@ The Pi keys off the leading six digits. Files without them are ignored.
   Brad can see who got the brief and why.
 - **Briefs from the notes library (2026-12-02).** A `request` note dropped into
   BdRNotes (Drop page, Discord, Drive drop folder) that asks for software is
-  flagged `dev: "queued"` on `RATSNEST`. `app/notes_handoff.py` (timer
-  `bdrdev-notes-handoff`, every 5 min) collects it over SSH into a READY
+  flagged `dev: "queued"` on `RATSNEST`. `app/notes_handoff.py` (user timer
+  `bdrdev-notes-handoff`, every 5 min; `systemctl --user` / `journalctl --user -u
+  bdrdev-notes-handoff`, units in `systemd/user/`) collects it over SSH into a READY
   `_Requests/rNote <title>/` here, with the note and its attachments. Dispatch it
   the same way as a RatDev brief. The folder is gitignored, because this repo is
   public: archive a routing line only, never the note text or attachments. Record

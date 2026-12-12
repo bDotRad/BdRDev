@@ -44,7 +44,7 @@ GitHub from here; every other box only pulls.
 | CloudCLI (Claude Code web UI) | `CloudCLI` | `http://bdrpisrvdev:3001` (tailnet IP only) | deployed |
 | BdRWebGUIDev | `WebGUI` | `http://bdrpisrvdev.local:8430` · `…ts.net:8430` | live |
 | BdRInterlock — PLC trip/interlock workbook as a web app (client data, not public) | `Interlock` | `http://127.0.0.1:8460`; planned `https://bdrpisrvdev.tail0ed3f6.ts.net:8446` | built 2026-12-02; service + serve waiting on Brad (`BdRInterlock/_Requests/rServe it.md`) |
-| notes → DEV handoff (`app/notes_handoff.py`, timer `bdrdev-notes-handoff`) | — | — | built 2026-12-02; reads `RATSNEST:~/vault` over SSH (read-only), drops READY `_Requests/rNote …/` here; timer install waiting on Brad |
+| notes → DEV handoff (`app/notes_handoff.py`, timer `bdrdev-notes-handoff`) | — | — | built 2026-12-02; reads `RATSNEST:~/vault` over SSH (read-only), drops READY `_Requests/rNote …/` here; live 2026-12-12 as a **user** timer (`systemctl --user`, linger on; units in `systemd/user/`) |
 | self-hosted Supabase — fleet **ecosystem** DB | — | `http://127.0.0.1:8000` | live (this box is ecosystem master) |
 | `DEV-cfg` = `BdRVSrvDev` repo | `DEV-cfg` | — | box config only, not a service |
 

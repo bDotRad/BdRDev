@@ -1,0 +1,9 @@
+[Unit]
+Description=BdRDev: collect build requests flagged in the notes library on RATSNEST
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/bdr/projects/BdRDev/app
+Environment=STATE_DIR=/home/bdr/projects/BdRDev/state
+ExecStart=/home/bdr/projects/BdRDev/venv/bin/python3 /home/bdr/projects/BdRDev/app/notes_handoff.py

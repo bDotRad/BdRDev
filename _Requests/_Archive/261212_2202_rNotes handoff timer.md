@@ -1,4 +1,7 @@
-WAITING RESPONSE
+DONE 2026-12-12 22:02
+
+Installed by Claude as a user-level timer instead of the sudo Action below (no sudo on DEV; linger is on for bdr). Units: systemd/user/bdrdev-notes-handoff.{service,timer} (system unit minus User=), copied to ~/.config/systemd/user/, enabled --now. First run collected 3 queued notes (KitchenHub v3 correction, Claude edit access, home network diagram); the SB1 replay note was collected by hand just before. Check: systemctl --user list-timers bdrdev-notes-handoff.timer
+
 
 # Install the notes → DEV handoff timer
 
