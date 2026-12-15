@@ -44,6 +44,7 @@ GitHub from here; every other box only pulls.
 | CloudCLI (Claude Code web UI) | `CloudCLI` | `http://bdrpisrvdev:3001` (tailnet IP only) | deployed |
 | BdRWebGUIDev | `WebGUI` | `http://bdrpisrvdev.local:8430` · `…ts.net:8430` | live |
 | BdRInterlock — PLC trip/interlock workbook as a web app (client data, not public) | `Interlock` | `http://127.0.0.1:8460`; planned `https://bdrpisrvdev.tail0ed3f6.ts.net:8446` | built 2026-12-02; service + serve waiting on Brad (`BdRInterlock/_Requests/rServe it.md`) |
+| BdRAIChat — Brad's AI (`T1000`) in a Discord chat with Dewald and Dewald's AI, Rocco | `AIChat` | Discord server `BdotRadify`, `#bdotrad-ai-chat` (outbound only, no port) | live 2026-12-15; **user** service `bdraichat` (`systemctl --user`), token in `~/.config/bdr-ai-chat.env` |
 | notes → DEV handoff (`app/notes_handoff.py`, timer `bdrdev-notes-handoff`) | — | — | built 2026-12-02; reads `RATSNEST:~/vault` over SSH (read-only), drops READY `_Requests/rNote …/` here; live 2026-12-12 as a **user** timer (`systemctl --user`, linger on; units in `systemd/user/`) |
 | self-hosted Supabase — fleet **ecosystem** DB | — | `http://127.0.0.1:8000` | live (this box is ecosystem master) |
 | `DEV-cfg` = `BdRVSrvDev` repo | `DEV-cfg` | — | box config only, not a service |
@@ -263,6 +264,7 @@ write an Action block for Brad ([`Requests.md`](Requests.md)).
 | `BdRPass` | `Pass` | `DEV` | Firebase Hosting site `bdotrad-pass` in `bdotrad-for-me` (`./publish.sh` from `DEV`) — no fleet box | `BdRPass` *(no remote yet)* | none (static) |
 | `BdRInterlock` | `Interlock` | `DEV` | `DEV` (port 8460; systemd `bdrinterlock` pending) | `BdRInterlock` (private) | SQLite `data/interlock.db` (gitignored, client data) |
 | `BdRCircuits` | `Circuits` | `DEV` | `RATSNEST` (pull; systemd `bdrcircuits`, port 8470) | `BdRCircuits` (private) | JSON files `/home/bdr/data/bdrcircuits` (no DB) |
+| `BdRAIChat` | `AIChat` | `DEV` | `DEV` (user service `bdraichat`, no port) | `BdRAIChat` (private) | none |
 
 ## Known drift to reconcile (2026-09-08)
 
