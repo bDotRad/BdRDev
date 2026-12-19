@@ -98,6 +98,11 @@ The Pi keys off the leading six digits. Files without them are ignored.
   `261212 Private home network diagram` (notes library) → new project `BdRNetMap`
   (tailnet only, static, never public). `261212 Claude edit access under 001 Drop`
   (notes library) → existing `BdRNotes` (append-drops in the drop pipeline).
+  `261215 BdRFlowLab PumpTab` → existing `BdRapps` (Pump tab on `/flowlab/`: gear pump sizer).
+  `261216 HowIThinkStuffWorks Topic - OSI Layers and Modbus` → existing
+  `BdRHowIThinkItWorks` (three new topic pages in a "Basic Networking" group).
+  `261219 BdRTrapLab` → existing `BdRBuild` (starter plus Trap calculator / Trap springs
+  tabs; built and live 2026-12-20, current brief is v2 in the Drive project folder).
 
 ## Requests.md and Actions.md format
 
