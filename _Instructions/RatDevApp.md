@@ -103,6 +103,13 @@ The Pi keys off the leading six digits. Files without them are ignored.
   `BdRHowIThinkItWorks` (three new topic pages in a "Basic Networking" group).
   `261219 BdRTrapLab` → existing `BdRBuild` (starter plus Trap calculator / Trap springs
   tabs; built and live 2026-12-20, current brief is v2 in the Drive project folder).
+  `261220 BdRBuild seed Kitchen door stop` → existing `BdRBuild` (data only: one build added
+  to the live database by the BdRDev session, no code change).
+  `261223 BdRIS notes update` → done by the BdRDev session (notes only: Google Doc
+  `004 BdRIS/BdRIS Notes` for Claude chat; no `_Requests/` item in `BdRIS`).
+  `261223 HowIThinkStuffWorks Topic - VSD Noise on Neutral and Earth` → existing
+  `BdRHowIThinkItWorks` (new topic `/vsd_noise/`: single line diagram, N-E ladder line, frequency
+  sweep; built and live 2026-12-23 by the BdRDev session).
 
 ## Requests.md and Actions.md format
 
