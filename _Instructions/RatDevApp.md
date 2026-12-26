@@ -110,6 +110,8 @@ The Pi keys off the leading six digits. Files without them are ignored.
   `261223 HowIThinkStuffWorks Topic - VSD Noise on Neutral and Earth` → existing
   `BdRHowIThinkItWorks` (new topic `/vsd_noise/`: single line diagram, N-E ladder line, frequency
   sweep; built and live 2026-12-23 by the BdRDev session).
+  `261226 Family TV notice board` (from FrontDoor `001_Inbox`) → existing `BdRNA` (HA card with TV
+  and phone modes; built and live 2026-12-26 by the BdRDev session).
 
 ## Requests.md and Actions.md format
 
