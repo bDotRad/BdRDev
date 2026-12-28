@@ -18,3 +18,6 @@ tls/renew.log
 # Notes collected from RATSNEST by app/notes_handoff.py: private text + attachments,
 # and this repo is public. The dispatching session archives a routing line only.
 _Requests/rNote */
+
+# Live session coordination, not history (_Instructions/Comms.md)
+_Comms.md
