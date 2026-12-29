@@ -265,7 +265,7 @@ write an Action block for Brad ([`Requests.md`](Requests.md)).
 | `BdRPass` | `Pass` | `DEV` | Firebase Hosting site `bdotrad-pass` in `bdotrad-for-me` (`./publish.sh` from `DEV`) — no fleet box | `BdRPass` *(no remote yet)* | none (static) |
 | `BdRInterlock` | `Interlock` | `DEV` | `DEV` (port 8460; systemd `bdrinterlock` pending) | `BdRInterlock` (private) | SQLite `data/interlock.db` (gitignored, client data) |
 | `BdRCircuits` | `Circuits` | `DEV` | `RATSNEST` (pull; systemd `bdrcircuits`, port 8470) | `BdRCircuits` (private) | JSON files `/home/bdr/data/bdrcircuits` (no DB) |
-| `BdRLetMeHaveAGo` | `HaveAGo` | `DEV` | Firebase Hosting site `bdotrad-letmehaveago` in `bdotrad-for-the-ppl` (`./publish.sh` from `DEV`) — no fleet box; user timer `bdrletmehaveago-inbox` on `DEV` collects its Drive inbox | `BdRLetMeHaveAGo` (private) | none (static) |
+| `BdRLetMeHaveAGo` | `HaveAGo` | `DEV` | Firebase Hosting site `bdotrad-letmehaveago` in `bdotrad-for-the-ppl` (`./publish.sh` from `DEV`) — no fleet box; user timer `bdrletmehaveago-inbox` on `DEV` collects its Drive inbox | `BdRLetMeHaveAGo` (private) | Firestore `bdotrad-for-the-ppl` `lmh_*` (rules in BdRapps) |
 | `BdRAIChat` | `AIChat` | `DEV` | `DEV` (user service `bdraichat`, no port) | `BdRAIChat` (private) | none |
 
 ## Known drift to reconcile (2026-09-08)
