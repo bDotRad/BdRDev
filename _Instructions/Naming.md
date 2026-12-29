@@ -74,7 +74,7 @@ Canonical = the repo directory name. Handle is for tables and prose.
 | `RoomDemo` | `BdRRoomDemo` | a mate's control room demolition tracker `https://roomdemo.bdotrad.me` | Firebase `bdotrad-for-the-ppl` *(no fleet box)* |
 | `Interlock` | `BdRInterlock` | PLC trip/interlock workbook as a web app (devices, report, what-if, Ask); client data, not public | `DEV` |
 | `Circuits` | `BdRCircuits` | schematic + 3D circuit planner, parts from JSON / Claude, wire list + BOM `https://circuits.bdotrad.me` (tailnet only) | `RATSNEST` |
-| `Toby` | `TobysPieceOfShit` | private photo + notes wiki for one repair job, fed from a Drive folder; shown as "Toby's Piece of Shit" | `RATSNEST` *(planned)* |
+| `HaveAGo` | `BdRLetMeHaveAGo` | public wiki of fault finding and repairs `https://letmehaveago.bdotrad.me`; replaced `TobysPieceOfShit` (retired 2026-12-30) | Firebase `bdotrad-for-the-ppl` *(no fleet box)* |
 | `AIChat` | `BdRAIChat` | Discord chat bot `T1000`, chat only; separate from the BdRNotes bot | `DEV` |
 | `CloudCLI` | *(third-party, no repo)* | `@cloudcli-ai/cloudcli` — Claude Code web UI | `DEV` |
 

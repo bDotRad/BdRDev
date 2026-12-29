@@ -46,7 +46,7 @@ Facts here are a lookup only: `FLEET.md` / `Naming.md` win if they disagree.
 | Pass, KDF, key derivation, password stretching | `BdRPass` | Firebase `bdotrad-for-me` (`pass.bdotrad.me`) | `publish.sh` |
 | RoomDemo, room demo, control room demolition, the mate's makeover | `BdRRoomDemo` | Firebase `bdotrad-for-the-ppl` (`roomdemo.bdotrad.me`); rules block in BdRapps | `publish.sh` |
 | Bird, bird detector | `BdRBirdDetector` | `BIRD` (off-tailnet) | push, box pulls |
-| Toby, Toby's Piece of Shit | `TobysPieceOfShit` | `RATSNEST` (planned) | push, box pulls |
+| Have a go, Let Me Have a Go, Toby, Toby's Piece of Shit | `BdRLetMeHaveAGo` | Firebase `bdotrad-for-the-ppl` (`letmehaveago.bdotrad.me`) | `publish.sh` |
 | **DEV**, dashboard, scheduler, fleet, domains, DNS, new project, RatDev brief | `BdRDev` | `DEV` | local; dashboard restart needs Brad |
 | WebGUI sandbox | `BdRWebGUIDev` | `DEV` :8430 | local |
 | HomeStore, NAS, photos, Immich | none yet (brief `261203 BdRHomeStore`, idea stage) | planned NAS | — |

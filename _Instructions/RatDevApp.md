@@ -121,7 +121,7 @@ The Pi keys off the leading six digits. Files without them are ignored.
   client-side only, localStorage presets, no rules change; embeddable so BdRKeyWake's
   Apps tab can iframe it; request `rBdRKeyWakeCalc.md`).
   `261230 Tobys Piece of Shit` (Drive `000 RatDev`) → new project `TobysPieceOfShit`
-  (RATSNEST, private, GitHub private; request `rBuild from RatDev brief.md`).
+  (RATSNEST, private), then the same day → `BdRLetMeHaveAGo` instead, a public site on Firebase.
 
 ## Requests.md and Actions.md format
 

@@ -194,7 +194,7 @@ public site can use file storage or server-side code.
 
 | Firebase project | for | Firestore rules owned by |
 |---|---|---|
-| `bdotrad-for-the-ppl` | public facing: Apps, HowIThinkItWorks, Calc, Build; also RoomDemo (sign-in, Brad + invited members only) | `BdRapps` |
+| `bdotrad-for-the-ppl` | public facing: Apps, HowIThinkItWorks, Calc, Build, Let Me Have a Go; also RoomDemo (sign-in, Brad + invited members only) | `BdRapps` |
 | `bdotrad-for-me` | private (Brad's Google account only): Drop, Stuff (+ its Wiki), ImpSys (MakeGood), Gifts; also Me and Pass (static, no auth) | `BdRNotes` |
 
 | what | handle | URL(s) | status |
@@ -208,6 +208,7 @@ public site can use file storage or server-side code.
 | BdRCalc — library of calculators (tapered hole, …) | `Calc` | `https://calc.bdotrad.me` (site `bdotrad-calc` in `bdotrad-for-the-ppl`; also `bdotrad-calc.web.app`) | live (custom domain 2026-12-01) |
 | BdRBuild — maker build tracker (phases, parts, vendor prices, carts, budget, timeline) | `Build` | `https://build.bdotrad.me` (site `bdotrad-build` in `bdotrad-for-the-ppl`; also `bdotrad-build.web.app`) | live (custom domain 2026-12-03); app built to brief step 7, waiting on BdRapps Firestore rules |
 | BdRRoomDemo — a mate's control room demolition + makeover tracker (Item → Problems → Solutions, after MakeGood) | `RoomDemo` | `https://roomdemo.bdotrad.me` (site `bdotrad-roomdemo` in `bdotrad-for-the-ppl`; also `bdotrad-roomdemo.web.app`) | live (custom domain + Auth authorized domain 2026-12-10) |
+| BdRLetMeHaveAGo — public wiki of fault finding and repairs, to share with others | `HaveAGo` | `https://letmehaveago.bdotrad.me` (site `bdotrad-letmehaveago` in `bdotrad-for-the-ppl`; also `bdotrad-letmehaveago.web.app`) | live (2026-12-30) |
 | BdRMe — front page, one tile per hosted site (`.bdotrad.me` + `*.web.app` addresses) | `Me` | `https://me.bdotrad.me` (site `bdotrad-me` in `bdotrad-for-me`; also `bdotrad-me.web.app`) | live (custom domain 2026-12-01) |
 | BdRPass — slow KDF page (Argon2id / scrypt / PBKDF2, all in-browser) | `Pass` | `https://pass.bdotrad.me` (site `bdotrad-pass` in `bdotrad-for-me`; also `bdotrad-pass.web.app`) | live (custom domain 2026-12-09) |
 | Drop — BdRNotes' upload page (source `BdRNotes/web/drop`) | `Notes` | `https://drop.bdotrad.me` (site `bdotrad-drop` in `bdotrad-for-me`) | live (cert provisioning 2026-11-23) |
@@ -264,7 +265,7 @@ write an Action block for Brad ([`Requests.md`](Requests.md)).
 | `BdRPass` | `Pass` | `DEV` | Firebase Hosting site `bdotrad-pass` in `bdotrad-for-me` (`./publish.sh` from `DEV`) — no fleet box | `BdRPass` *(no remote yet)* | none (static) |
 | `BdRInterlock` | `Interlock` | `DEV` | `DEV` (port 8460; systemd `bdrinterlock` pending) | `BdRInterlock` (private) | SQLite `data/interlock.db` (gitignored, client data) |
 | `BdRCircuits` | `Circuits` | `DEV` | `RATSNEST` (pull; systemd `bdrcircuits`, port 8470) | `BdRCircuits` (private) | JSON files `/home/bdr/data/bdrcircuits` (no DB) |
-| `TobysPieceOfShit` | `Toby` | `DEV` | `RATSNEST` (planned, not built yet) | `TobysPieceOfShit` (private) | files on `RATSNEST` (no DB) |
+| `BdRLetMeHaveAGo` | `HaveAGo` | `DEV` | Firebase Hosting site `bdotrad-letmehaveago` in `bdotrad-for-the-ppl` (`./publish.sh` from `DEV`) — no fleet box; user timer `bdrletmehaveago-inbox` on `DEV` collects its Drive inbox | `BdRLetMeHaveAGo` (private) | none (static) |
 | `BdRAIChat` | `AIChat` | `DEV` | `DEV` (user service `bdraichat`, no port) | `BdRAIChat` (private) | none |
 
 ## Known drift to reconcile (2026-09-08)
