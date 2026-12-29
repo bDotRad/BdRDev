@@ -116,6 +116,10 @@ The Pi keys off the leading six digits. Files without them are ignored.
   existing `BdRBuild` (new build "BdRKeyWake": ESP32/RF smart-key wake finder, same shape as
   BdRTankLab/BdRTrapLab — Methods + coil-tuning model + Data tabs, no separate repo;
   request `rBdRKeyWake.md`).
+  `261229 BdRKeyWakeCalc` (Drive `000 RatDev`, companion to BdRKeyWake) → existing
+  `BdRapps` (new static page `public/BdRKeyWakeCalc/`: LC coil + UHF antenna calculator,
+  client-side only, localStorage presets, no rules change; embeddable so BdRKeyWake's
+  Apps tab can iframe it; request `rBdRKeyWakeCalc.md`).
 
 ## Requests.md and Actions.md format
 
