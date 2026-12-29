@@ -120,6 +120,8 @@ The Pi keys off the leading six digits. Files without them are ignored.
   `BdRapps` (new static page `public/BdRKeyWakeCalc/`: LC coil + UHF antenna calculator,
   client-side only, localStorage presets, no rules change; embeddable so BdRKeyWake's
   Apps tab can iframe it; request `rBdRKeyWakeCalc.md`).
+  `261230 Tobys Piece of Shit` (Drive `000 RatDev`) → new project `TobysPieceOfShit`
+  (RATSNEST, private, GitHub private; request `rBuild from RatDev brief.md`).
 
 ## Requests.md and Actions.md format
 
