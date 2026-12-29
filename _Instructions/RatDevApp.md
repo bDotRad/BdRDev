@@ -112,6 +112,10 @@ The Pi keys off the leading six digits. Files without them are ignored.
   sweep; built and live 2026-12-23 by the BdRDev session).
   `261226 Family TV notice board` (from FrontDoor `001_Inbox`) → existing `BdRNA` (HA card with TV
   and phone modes; built and live 2026-12-26 by the BdRDev session).
+  `261229 BdRKeyWake` (Drive `000 RatDev`, first auto-collected by the Drive watcher) →
+  existing `BdRBuild` (new build "BdRKeyWake": ESP32/RF smart-key wake finder, same shape as
+  BdRTankLab/BdRTrapLab — Methods + coil-tuning model + Data tabs, no separate repo;
+  request `rBdRKeyWake.md`).
 
 ## Requests.md and Actions.md format
 
